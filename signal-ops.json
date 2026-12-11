@@ -1,5 +1,5 @@
 {
-  "seq": 0,
-  "updated_at": "2026-12-03T17:15:00+08:00",
-  "note": "运营部 Potato 门铃：主控向 org-ops/bridge/inbox 投单时同步 seq+1"
+  "seq": 1,
+  "updated_at": "2026-12-11T16:10:22+08:00",
+  "note": "运营部 Potato 门铃：主控向 org-ops/bridge/inbox 投单时同步 seq+1；本轮 ETSY-2026-002"
 }
